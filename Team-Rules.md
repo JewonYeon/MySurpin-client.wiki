@@ -1,9 +1,25 @@
 ## Format
+### Task card (Issue) 
+```
+## [Client/Server] Type/Detail
+- Type: `feature`, `refactoring`, `delete`, ...
+
+### Detail
+
+### TODO
+- [ ] 세부사항1
+- [ ] 세부사항2
+- [ ] 세부사항3
+
+### Labels
+- Estimated Time: `1h` `2h` `3h`
+- Sprint: `Sprint1`, `Sprint2`, ...
+- Urgency: `High`, `Middle`, `Low`
+```
+
 ### PR
 ``` [Client #1] Component/detail ``` <br>
 ``` [Server #1] Func/detail```
-
-### Issue card
 
 ### Code Formatting
 * 들여쓰기 공백 2
