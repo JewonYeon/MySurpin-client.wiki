@@ -11,7 +11,7 @@
 ### 연제원(@yjw9852 | Front-end) <a href="https://github.com/JewonYeon"><img src="https://img.shields.io/badge/Github-181717?style=flat-square&logo=GitHub&logoColor=white"/> </a> <a href="https://yeonjewon.tistory.com/"><img src="https://img.shields.io/badge/Blog-FF5722?style=flat-square&logo=Blogger&logoColor=white"/></a>
 ---1차 프로젝트 소감---
 
-```영재 개발자```
+``` ```
 
 ### 하윤택(@yunteak.ha | Front-end) <a href="https://github.com/haviolin21"><img src="https://img.shields.io/badge/Github-181717?style=flat-square&logo=GitHub&logoColor=white"/> </a> <a href="https://haviolin21.tistory.com/"><img src="https://img.shields.io/badge/Blog-FF5722?style=flat-square&logo=Blogger&logoColor=white"/></a>
 
