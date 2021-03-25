@@ -1,3 +1,3 @@
 ### DB Schema
 
-![스크린샷 2021-03-19 오전 7 50 40](https://user-images.githubusercontent.com/74640917/111708381-16d6b900-8889-11eb-8869-ae97d5c874e2.png)
+![image](https://user-images.githubusercontent.com/74640917/112450700-fe3e3580-8d97-11eb-9a77-ee63ddc3407e.png)
