@@ -1,6 +1,8 @@
 # beDev
 ![image](https://user-images.githubusercontent.com/73514971/112421018-a5f43d00-8d71-11eb-8d09-e2a68ef1079a.png)
 
+IM 26기 4명이 모인 👩‍💻👨‍💻👨‍💻👨‍💻 be-Dev 입니다. 개발자가 되고싶은 우리들의 염원을 담아 be + developer를 합쳐 beDev 팀 명이 탄생했습니다. 😄
+
 # My Surpin🌊
 <img width="953" alt="스크린샷 2021-03-25 오후 1 45 26" src="https://user-images.githubusercontent.com/73514971/112420324-5d884f80-8d70-11eb-9bc2-7c5946425439.png">
 
