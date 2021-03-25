@@ -12,9 +12,23 @@
 ``` ```
 
 ### 연제원(@yjw9852 | Front-end) <a href="https://github.com/JewonYeon"><img src="https://img.shields.io/badge/Github-181717?style=flat-square&logo=GitHub&logoColor=white"/> </a> <a href="https://yeonjewon.tistory.com/"><img src="https://img.shields.io/badge/Blog-FF5722?style=flat-square&logo=Blogger&logoColor=white"/></a>
----1차 프로젝트 소감---
 
-``` ```
+```🙆나도 개발자~!```
+<br> 
+나는 2주 프로젝트를 진행하기 한달 전부터 너무 설렜었다. 단순히 배우는 것에만 그치지 않고 드디어 이를 활용하여 '무언가를 직접 내손으로 만들겠구나!' 하고 말이다. 사실 처음에는 어떤 기능이라도 금방 구현할 수 있을 줄 알았다. 하지만...!
+<br>
+처음 구상하는 것 부터 정말 어려웠다. 전체적인 흐름, 와이어프레임 등 단순히 한 페이지를 구현하는 것이 아니기 때문에 종합적으로 생각을 하다보니 자꾸 빼먹는 부분이 생겨 나중에 수정하느라 고생을 많이 한 것 같다. 또한 단순히 아는 것과 제대로 알고 활용하는 것은 하늘과 땅 차이라는 것을 느꼈다. 기능들을 추가할 때 마다 관리해야 할 상태, 변수명, 연결 관계 등 고려할 것이 배로 늘어났고 이를 생각하다보니 무한 에러가 발생했다... 금방 해결할 수 있을 문제 같았는데 시간만 잡아먹고 결국 팀원분들에게 도움을 받기도 해 너무 죄송했다. 해결을 하지 못해 밤을 새는 날이 허다했다. 
+<br>
+하지만 이번 첫 프로젝트를 진행하며 단순히 힘들기만 했던 것이 아니라 정말 많은 경험과 교훈을 얻었다. 무언가를 개발할 땐 어떤 오류를 마주할 지 아무도 모른다는 것, 초기 프로젝트 설계 단계의 중요성, 체력 관리의 중요성, 팀의 소중함 등! 이 외에도 정말 많지만 앞으로 꼭 가져야 할 마음가짐을 따로 메모했었다.
+- 단순히 한 부분만 보지말고, **전체적인 흐름을 파악**하자.
+- 그 순간의 에러만을 해결하려 남의 코드를 찾지 말고, **스스로 원인을 분석하고 해결 방법을 도출**해내자.
+- **알고 쓰자!**
+프로젝트는 나 스스로를 바꿀 계기가 된 것 같다.
+<br>
+마지막으로 무사히 프로젝트를 마무리 할 수 있었던 가장 큰 이유는 우리 팀원들 덕분이라고 생각한다. 다들 각자 맡은 바에 포기하지 않고 끝까지 해결하려 하는 모습을 보며 마음가짐을 새로 가졌다. 또한 우리 **beDev** 팀원 분들 덕에 지치지 않고, 즐겁게 진행할 수 있었다!!!!
+<br>
+앞으로 남은 4주 프로젝트는 정말로 2주 프로젝트 때 느꼈던 감정, 배웠던 교훈을 마음에 깊숙이 새겨 임할 것이다.
+
 
 ### 하윤택(@yunteak.ha | Front-end) <a href="https://github.com/haviolin21"><img src="https://img.shields.io/badge/Github-181717?style=flat-square&logo=GitHub&logoColor=white"/> </a> <a href="https://haviolin21.tistory.com/"><img src="https://img.shields.io/badge/Blog-FF5722?style=flat-square&logo=Blogger&logoColor=white"/></a>
 
