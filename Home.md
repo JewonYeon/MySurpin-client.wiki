@@ -1,5 +1,5 @@
 # My Surpin🌊
-<img width="953" alt="스크린샷 2021-03-25 오후 1 45 26" src="https://user-images.githubusercontent.com/73514971/112420324-5d884f80-8d70-11eb-9bc2-7c5946425439.png">
+<img width="850" alt="스크린샷 2021-03-25 오후 1 45 26" src="https://user-images.githubusercontent.com/73514971/112420324-5d884f80-8d70-11eb-9bc2-7c5946425439.png">
 
 ## 🏄‍♂️ CREATE YOUR OWN BOOKMARK! 🏄‍♀️
 Myserpin is a combination of My + surfing + pin. You know MY, but you're probably wondering what Suffin means. A combination of 🏄‍♂️ and 📌 in Web surfing.
@@ -20,7 +20,7 @@ If you find a place you like while surfing, put a pin on it! And share your own 
   서핑을 하다 마음에 드는 장소를 발견하면 핀을 꽂아두세요! 그리고 나만의 장소인 My Surpin을 공유해보세요! 다른 사람의 장소가 궁금하다구요? 다른 사람의 Surpin도 구경해보세요! 혹시 좋은 팁을 얻을 수 있지 않을까요?
 
 ## beDev
-![image](https://user-images.githubusercontent.com/73514971/112421018-a5f43d00-8d71-11eb-8d09-e2a68ef1079a.png)
+![C4xpiqYr_400x400](https://user-images.githubusercontent.com/73514971/112431133-7568cf00-8d82-11eb-9d8d-e75492a138dd.jpeg)
 
 IM 26기 4명이 모인 👩‍💻👨‍💻👨‍💻👨‍💻 be-Dev 입니다.
 
@@ -28,13 +28,13 @@ IM 26기 4명이 모인 👩‍💻👨‍💻👨‍💻👨‍💻 be-Dev 입�
 
 ## 🔧 사용 스택 및 스택 아키텍처
 
-<img width="988" alt="스크린샷 2021-03-25 오후 1 46 55" src="https://user-images.githubusercontent.com/73514971/112420466-97595600-8d70-11eb-8b4a-709a0c43e16e.png">
+<img width="850" alt="스크린샷 2021-03-25 오후 1 46 55" src="https://user-images.githubusercontent.com/73514971/112420466-97595600-8d70-11eb-8b4a-709a0c43e16e.png">
 
 ## Front-end
 <img width="850" alt="스크린샷 2021-03-25 오후 3 43 02" src="https://user-images.githubusercontent.com/73514971/112430698-d93ec800-8d81-11eb-8488-930656f9b35e.png">
 
 ## Back-end
-<img width="634" alt="스크린샷 2021-03-25 오후 3 39 45" src="https://user-images.githubusercontent.com/73514971/112430933-291d8f00-8d82-11eb-85d2-506586feed57.png">
+<img width="850" alt="스크린샷 2021-03-25 오후 3 39 45" src="https://user-images.githubusercontent.com/73514971/112430933-291d8f00-8d82-11eb-85d2-506586feed57.png">
 
 ## Member Infomation
 
