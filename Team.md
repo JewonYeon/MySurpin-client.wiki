@@ -1,0 +1,7 @@
+### 김주혜(@kjh960215 | Front-end) <a href="https://github.com/Juhye-Kim"><img src="https://img.shields.io/badge/Github-181717?style=flat-square&logo=GitHub&logoColor=white"/> </a> <a href="https://joooing.tistory.com/"><img src="https://img.shields.io/badge/Blog-FF5722?style=flat-square&logo=Blogger&logoColor=white"/></a>
+
+### 장유빈(@developersurfer | Back-end) <a href="https://github.com/yubin-j"><img src="https://img.shields.io/badge/Github-181717?style=flat-square&logo=GitHub&logoColor=white"/> </a> <a href="https://medium.com/yubin-j"><img src="https://img.shields.io/badge/Blog-FF5722?style=flat-square&logo=Blogger&logoColor=white"/></a>
+
+### 연제원(@jyw9852 | Front-end) <a href="https://github.com/JewonYeon"><img src="https://img.shields.io/badge/Github-181717?style=flat-square&logo=GitHub&logoColor=white"/> </a> <a href="https://yeonjewon.tistory.com/"><img src="https://img.shields.io/badge/Blog-FF5722?style=flat-square&logo=Blogger&logoColor=white"/></a>
+
+### 하윤택(@yunteak.ha | Front-end) <a href="https://github.com/haviolin21"><img src="https://img.shields.io/badge/Github-181717?style=flat-square&logo=GitHub&logoColor=white"/> </a> <a href="https://haviolin21.tistory.com/"><img src="https://img.shields.io/badge/Blog-FF5722?style=flat-square&logo=Blogger&logoColor=white"/></a>
