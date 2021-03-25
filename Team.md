@@ -1,14 +1,14 @@
-### 김주혜(@kjh960215 | Front-end) <a href="https://github.com/Juhye-Kim"><img src="https://img.shields.io/badge/Github-181717?style=flat-square&logo=GitHub&logoColor=white"/> </a> <a href="https://joooing.tistory.com/"><img src="https://img.shields.io/badge/Blog-FF5722?style=flat-square&logo=Blogger&logoColor=white"/></a>
+### 김주혜(@jooing | Front-end) <a href="https://github.com/Juhye-Kim"><img src="https://img.shields.io/badge/Github-181717?style=flat-square&logo=GitHub&logoColor=white"/> </a> <a href="https://joooing.tistory.com/"><img src="https://img.shields.io/badge/Blog-FF5722?style=flat-square&logo=Blogger&logoColor=white"/></a>
 ---1차 프로젝트 소감---
 
-```타의추종 불문 천재 개발자```
+``` ```
 
 ### 장유빈(@developersurfer | Back-end) <a href="https://github.com/yubin-j"><img src="https://img.shields.io/badge/Github-181717?style=flat-square&logo=GitHub&logoColor=white"/> </a> <a href="https://medium.com/yubin-j"><img src="https://img.shields.io/badge/Blog-FF5722?style=flat-square&logo=Blogger&logoColor=white"/></a>
 ---1차 프로젝트 소감---
 
-```서핑하는 천재 개발자```
+``` ```
 
-### 연제원(@jyw9852 | Front-end) <a href="https://github.com/JewonYeon"><img src="https://img.shields.io/badge/Github-181717?style=flat-square&logo=GitHub&logoColor=white"/> </a> <a href="https://yeonjewon.tistory.com/"><img src="https://img.shields.io/badge/Blog-FF5722?style=flat-square&logo=Blogger&logoColor=white"/></a>
+### 연제원(@yjw9852 | Front-end) <a href="https://github.com/JewonYeon"><img src="https://img.shields.io/badge/Github-181717?style=flat-square&logo=GitHub&logoColor=white"/> </a> <a href="https://yeonjewon.tistory.com/"><img src="https://img.shields.io/badge/Blog-FF5722?style=flat-square&logo=Blogger&logoColor=white"/></a>
 ---1차 프로젝트 소감---
 
 ```영재 개발자```
