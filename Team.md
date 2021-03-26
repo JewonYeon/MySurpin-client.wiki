@@ -60,7 +60,7 @@
 
 ### 하윤택(@yunteak.ha | Front-end) <a href="https://github.com/haviolin21"><img src="https://img.shields.io/badge/Github-181717?style=flat-square&logo=GitHub&logoColor=white"/> </a> <a href="https://haviolin21.tistory.com/"><img src="https://img.shields.io/badge/Blog-FF5722?style=flat-square&logo=Blogger&logoColor=white"/></a>
 
-```한발짝씩 나아가는 개발자``` 
+```한발짝씩 나아가는 개발자🧗‍♂️``` 
 
 <br>2주 프로젝트를 시작하기 전에 두려움이 가득했습니다. 나는 아직까지 배운게 많지 않은 것 같은데 해낼 수 있을까? 짧은 기간안에 처음부터 끝까지 동작이되는 사이트를 개발할 수 있을까? 여러 생각이 들었지만, 코드스테이츠 졸업생의 말이 떠올랐습니다. '프로젝트 때 퍼즐의 조각이 맞춰지는 느낌이다.' 지금까지 프리코스, 이머시브 코스를 겪으면서 배웠던 것들이 퍼즐의 조각처럼 떠다녔는데 프로젝트를 하면서 이 조각들이 맞춰질 것이란 생각이 들었습니다. 이 말을 기억하며 프로젝트를 시작했습니다. 팀원들과 함께 하나씩 차근히 진행하다보니 어느새 멋진 'be Dev'만의 사이트가 만들어졌습니다. 아직 더 많은것을 배워야하고, 부족하지만 팀원들과 함께해서 즐거웠고 큰 힘이 되었습니다. 그리고 이 기간동안 많이 배우게되었습니다.
 
