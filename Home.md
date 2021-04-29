@@ -25,8 +25,6 @@ If you find a place you like while surfing, put a pin on it! And share your own 
 <br>
 
 ## beDev
-![C4xpiqYr_400x400](https://user-images.githubusercontent.com/73514971/112431133-7568cf00-8d82-11eb-9d8d-e75492a138dd.jpeg)
-
 IM 26기 4명이 모인 👩‍💻👨‍💻👨‍💻👨‍💻 be-Dev 입니다.
 
 개발자가 되고싶은 우리들의 염원을 담아 be + developer를 합쳐 beDev 팀 명이 탄생했습니다. 😄
